@@ -1,0 +1,1 @@
+# vhl-public-assets
